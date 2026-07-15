@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+:root {
+  --color-ink: #171816;
+  --color-ivory: #f4efe5;
+  --color-gold: #b8945e;
+  --color-green: #28443b;
+  --color-burgundy: #6b3439;
+  --color-blue: #273d59;
+}
+
+@theme inline {
+  --font-serif: "Noto Serif KR", Georgia, serif;
+  --font-sans: "Pretendard", system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--color-ink);
+  color: var(--color-ivory);
+  font-family: var(--font-sans);
+  min-height: 100vh;
+}
+
+.font-serif {
+  font-family: var(--font-serif);
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.5s ease-out forwards;
+}
+
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 8s linear infinite;
+}
+
+input,
+select,
+textarea {
+  font-family: inherit;
+}
