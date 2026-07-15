@@ -2,6 +2,8 @@
 
 사주 계산 엔진과 OpenAI 해석을 분리한 AI 사주 상담 웹 서비스 MVP입니다.
 
+
+
 ## 기능
 
 - 출생 정보 입력 (양력/음력, 윤달, 출생 시간 모름 지원)
@@ -20,7 +22,7 @@ cp .env.example .env.local
 npm run dev
 ```
 
-브라우저에서 http://localhost:3000 접속
+브라우저에서 [http://localhost:3000](http://localhost:3000) 접속
 
 ## 계산 정책 (MVP)
 
@@ -30,11 +32,15 @@ npm run dev
 
 ## API
 
-| Route | 설명 |
-|-------|------|
-| `POST /api/calculate` | 사주 계산만 |
-| `POST /api/analyze` | 계산 + AI 분석 |
-| `POST /api/chat` | 추가 질문 |
+
+| Route                 | 설명         |
+| --------------------- | ---------- |
+| `POST /api/calculate` | 사주 계산만     |
+| `POST /api/analyze`   | 계산 + AI 분석 |
+| `POST /api/chat`      | 추가 질문      |
+
+
+
 
 ## 테스트
 
@@ -43,11 +49,15 @@ npm run test
 npm run build
 ```
 
+
+
 ## 배포 (Vercel)
 
 1. GitHub에 푸시
 2. Vercel에서 Import
 3. 환경 변수 `OPENAI_API_KEY` 설정
+
+
 
 ## 프로젝트 구조
 
@@ -57,3 +67,4 @@ lib/saju/      # 사주 계산 엔진
 lib/ai/        # OpenAI 연동
 components/    # UI 컴포넌트
 ```
+
